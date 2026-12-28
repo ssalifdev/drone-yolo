@@ -3,7 +3,7 @@ name = "drone-cv"
 version = "0.1.0"
 description = "Fine-tuned YOLO drone detection, tracking overlay and base-vs-finetuned comparison"
 requires-python = ">=3.10"
-license = { text = "AGPL-3.0" }
+license = { text = "MIT" }
 
 [build-system]
 requires = ["setuptools>=68"]
