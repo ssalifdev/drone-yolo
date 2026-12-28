@@ -109,9 +109,8 @@ In preview windows, `q` quits and `space` pauses.
 **GPU memory on Windows:** with 8 GB, set `--batch 6` yourself. Automatic batch sizing tried sizes that
 did not fit, and Windows moved the overflow into system memory, which made it extremely slow.
 
-## Credits and license
+## Credits
 
 - **Dataset:** Zhao et al., *Vision-based Anti-UAV Detection and Tracking*, IEEE T-ITS 2022
   ([paper](https://arxiv.org/abs/2205.10851), [repository](https://github.com/wangdongdut/DUT-Anti-UAV), Apache-2.0).
   The dataset itself is not included here.
-- **License:** [AGPL-3.0](LICENSE), because the project builds on Ultralytics YOLO, which uses the same license.
