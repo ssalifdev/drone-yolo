@@ -1,0 +1,7 @@
+# Install PyTorch with CUDA first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+ultralytics>=8.3
+opencv-python>=4.9
+lap>=0.5
+gdown>=5.2
+pytest>=8.0
